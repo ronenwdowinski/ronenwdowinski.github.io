@@ -10,9 +10,9 @@ sections:
     columns: 1
   content:
     text: |
-      Besides mathematics, I tend to do a good amount of birding, running, hiking, and rock climbing. 
+      Besides mathematics, I like to travel and see good photographs, especially close encounters with wildlife and landscapes.
     
-      Check out [my flickr](https://www.flickr.com/photos/203778738@N06/) for more of my wildlife photos.
+      Check out [my flickr](https://www.flickr.com/photos/203778738@N06/) for more of my photos.
       
       <br>
       

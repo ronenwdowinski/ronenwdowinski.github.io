@@ -16,7 +16,7 @@ highlight_name: true
 role: Postdoc at TU Graz
 
 # Short bio (displayed in user profile at the end of posts)
-bio: I am currently a postdoctoral researcher at TU Graz. My research interests include extremal, probabilistic, and topological combinatorics.
+bio: I am currently a postdoctoral researcher at TU Graz. My research interests include extremal, probabilistic, and topological combinatorics. I investigate combinatorial spaces from higher dimensional perspectives, often combining ideas from math, physics, and computer science.
 
 # Interests to show in About widget
 # interests:
@@ -36,7 +36,7 @@ bio: I am currently a postdoctoral researcher at TU Graz. My research interests 
 As of Fall 2026, I am on the job market. I am currently a postdoctoral researcher at the Institute of Discrete Mathematics at TU Graz, working with [Mihyun Kang](https://www.math.tugraz.at/~kang/). 
 I did my PhD in Combinatorics and Optimization at the University of Waterloo, under the supervision of Penny Haxell. 
 
-My research interests are in extremal, probabilistic, and topological combinatorics.
+My research interests are in extremal, probabilistic, and topological combinatorics. I investigate combinatorial spaces from higher dimensional perspectives, often combining ideas from math, physics, and computer science.
 
 Email address: wdowinski [at] math [dot] tugraz [dot] at.
 
