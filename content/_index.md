@@ -116,14 +116,14 @@ sections:
     text: "1. **Disjoint subsets generating the same subgroup** (in preparation). <br>
     With [Michael Anastos](https://sites.google.com/view/michael-anastos), [Matija Bucić](https://sites.google.com/view/matija-bucic/home), [Anna Geisler](https://www.math.tugraz.at/~geisler/), Max Gutkin, Mihyun Kang (https://www.math.tugraz.at/~kang/).
     
-    1. **Diameters and sizes of reconfiguration graphs on independent transversals** (in preparation). <br>
-    With [Wouter Cames van Batenburg](https://woutercvb.github.io/), Penny Haxell, [Ross J. Kang](https://staff.fnwi.uva.nl/j.r.kang/).
-    
     1. **Homomorphisms at positive temperature** (in preparation). <br>
     With [Anna Geisler](https://www.math.tugraz.at/~geisler/), [Mihyun Kang](https://www.math.tugraz.at/~kang/).
     
     1. **Scaling limits of series-parallel graphs with both vertex and edge counts** (in preparation). <br>
     With [Mihyun Kang](https://www.math.tugraz.at/~kang/), [Zéphyr Salvy](https://www.dmg.tuwien.ac.at/zsalvy/), [Benedikt Stufler](https://www.dmg.tuwien.ac.at/stufler/cv/).  
+    
+    1. **Supersaturation and reconfiguration diameter of independent transversals** ([arXiv Link](https://arxiv.org/abs/2611.21966)). <br>
+    With [Wouter Cames van Batenburg](https://woutercvb.github.io/), Penny Haxell, [Ross J. Kang](https://staff.fnwi.uva.nl/j.r.kang/).
     
     1. **Tight constructions for reconfigurations of independent transversals** ([arXiv Link](https://arxiv.org/abs/2604.21576)). <br>
     *Submitted*.
